@@ -35,7 +35,7 @@ npm install @angular/cli
 O comando `npm install -g` instala o pacote globalmente e não apenas no diretório corrente.
 - Verificar instalação do CLI:
 ```sh
-ng --version
+ng --version / ng version / ng v
 ```
 - Criar aplicação:
 ```sh
